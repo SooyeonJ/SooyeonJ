@@ -1,12 +1,12 @@
 # 👩‍💻 SOOYEON JEONG
-🎓 M.Eng. Candidate in Computer Science · Hanyang · Sep 2025 – ing </br>
-🎓 B.S. in Computer & Software Engineering · Hanyang </br>
+🎓 M.Eng. Candidate in Computer Science · Hanyang · Sep 2025 – ing  
+🎓 B.S. in Computer & Software Engineering · Hanyang  
 💼 IT System Operator · **Healthcare & Financial Data** · **DevOps** · **CI/CD** · **Database Operations**
-
 
 ---
 
 ## 💼 Career
+
 | Company | Duration |
 |---------|----------|
 | Korea Health Information Service (KHIS) | 2023.08 ~ now |
@@ -30,12 +30,13 @@
 
 ### 💊 UBCare — EMR System Operation & Development
 - 국내 1위 병의원 EMR(의사랑) 운영·유지보수
-  - eGFR 자동계산 기능 개발·출시 (2021.11 · 한국아스트라제네카 후원 · [의학신문](https://www.bosa.co.kr/news/articleView.html?idxno=2161395) 보도) 
+  - eGFR 자동계산 기능 개발·출시 (2021.11 · 한국아스트라제네카 후원 · [의학신문](https://www.bosa.co.kr/news/articleView.html?idxno=2161395) 보도)
 - Sybase 기반 이기종 DBMS 간 데이터 이관·컨버전
 
 ---
 
 ### 🚀 Featured Projects & Products
+
 | 프로젝트 | 한 줄 소개 & 핵심 가치 | 관련 링크 |
 |---|---|---|
 | **MediCost AI** | "흩어진 약값 데이터를, 한눈에 재무 리포트로"<br>투약이력 PDF를 AI가 자동 분석해 약제비 흐름과 연령대 평균 대비 재무 리스크를 진단·시각화 | 🔗 [Live Demo](https://medicost-ai.lovable.app/) |
@@ -44,18 +45,24 @@
 ---
 
 ## 📄 Research
+
 #### [Identifying Contact Time Required for Secondary Transmission of *Clostridioides difficile* Infections by Using Real-Time Locating System](https://wwwnc.cdc.gov/eid/article/30/5/23-1588_article)
 *Emerging Infectious Diseases, CDC — Vol.30, No.5, May 2024 · IF 7.2 🏅*
-- (SCI 논문 공동 저자) RTLS 기반 접촉 사례 4,196건 ⇒ 최종 3,620건 데이터셋 구축·피처 엔지니어링 
+- (SCI 논문 공동 저자) RTLS 기반 접촉 사례 4,196건 ⇒ 최종 3,620건 데이터셋 구축·피처 엔지니어링
 
 ---
 
 ## 🏆 Activities
+
+#### 🛡️ AI Threat Detection & Response Training *(2026.11 – ing)*
+- **AI 위협탐지·대응과정 16기** · 한국인터넷진흥원(KISA)
+
 #### 📈 [DB GAPS - Mock Investment Competition](https://github.com/SooyeonJ/investment-analytics) *(2026 06-09)*
 - 국내 자산배분 담당 · 188개 ETF 유니버스 대상 pykrx 기반 시세 조회·백테스팅 스크립트 개발
 - argparse 기반 CLI 도구 3종 설계 (`--file`/`--month`/`--date` 파라미터화) ⇒ 매월 코드 수정 없이 재실행 가능한 분석 파이프라인 구축
 - pandas로 종목별 보유구간(`series > 0`) 자동 슬라이싱 + pykrx `get_market_ohlcv_by_date` 종가 매핑 ⇒ 포지션 변화(분할매수)와 가격변동을 분리한 순수 수익률 계산 로직 설계
 - 실제 매도 시나리오 vs counterfactual(미매도 가정) 시계열을 `date_to_idx`로 정렬·병합 ⇒ 리밸런싱 효과를 %p 단위로 정량화
+
 ---
 
 ## 🎯 Interests
