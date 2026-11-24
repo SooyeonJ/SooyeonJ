@@ -54,9 +54,6 @@
 
 ## 🏆 Activities
 
-#### 🛡️ AI Threat Detection & Response Training *(2026.11 – ing)*
-- **AI 위협탐지·대응과정 16기** · 한국인터넷진흥원(KISA)
-
 #### 📈 [DB GAPS - Mock Investment Competition](https://github.com/SooyeonJ/investment-analytics) *(2026 06-09)*
 - 국내 자산배분 담당 · 188개 ETF 유니버스 대상 pykrx 기반 시세 조회·백테스팅 스크립트 개발
 - argparse 기반 CLI 도구 3종 설계 (`--file`/`--month`/`--date` 파라미터화) ⇒ 매월 코드 수정 없이 재실행 가능한 분석 파이프라인 구축
