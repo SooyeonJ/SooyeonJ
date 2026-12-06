@@ -1,7 +1,18 @@
 # 👩‍💻 SOOYEON JEONG
 🎓 M.Eng. Candidate in Computer Science · Hanyang · Sep 2025 – ing  
 🎓 B.S. in Computer & Software Engineering · Hanyang  
-💼 IT System Operator · **Healthcare & Financial Data** · **DevOps** · **CI/CD** · **Database Operations**
+💼 IT System Operator · **Healthcare & Financial Data** · **DevOps** · **CI/CD** · **Database Operations**  
+🏅 **PMP®** · Project Management Professional
+
+---
+
+## 📜 Certifications
+
+| Certification | Issuer | Acquired |
+|---|---|---|
+| **PMP®** | PMI | 2026.12 |
+| SQLD | K-DATA | |
+| Linux Master Level 2 | KAIT | |
 
 ---
 
