@@ -2,7 +2,7 @@
 🎓 M.Eng. Candidate in Computer Science · Hanyang · Sep 2025 – ing  
 🎓 B.S. in Computer & Software Engineering · Hanyang  
 💼 IT System Operator · **Healthcare & Financial Data** · **DevOps** · **CI/CD** · **Database Operations**  
-🏅 **PMP®** · 정보처리기사 · SQLD
+🏅 **PMP®**
 
 ---
 
