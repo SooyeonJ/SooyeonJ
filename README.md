@@ -53,6 +53,13 @@
 
 ---
 
+## 📚 Training
+
+#### 🛡️ KISA K-Shield Jr. — AI 위협탐지·대응과정 16기 *(2026.11 ~ 2026.12 · 160h)*
+- 한국인터넷진흥원(KISA) 아카데미 정규과정 수료 (2026.12.12)
+
+---
+
 ## 🏆 Activities
 
 #### 📈 [DB GAPS - Mock Investment Competition](https://github.com/SooyeonJ/investment-analytics) *(2026 06-09)*
